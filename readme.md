@@ -1,11 +1,15 @@
-#`npm -i atx-alerts`
+# atx-alerts
 
-This is a cli module just for help you with alerts in your code.
+Format success, info, warning, and error messages for a Node.js CLI.
 
-#Usage
-
-To install this CLI run the following command
+Requires Node.js 22 or newer and uses native ES modules.
 
 ```sh
-npm -i atxpaul
+npm install atx-alerts
+```
+
+```js
+import { alert } from 'atx-alerts';
+
+alert({ type: 'success', name: 'DONE', msg: 'All jobs are done!' });
 ```
