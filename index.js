@@ -5,8 +5,8 @@ const green = chalk.green;
 const greenI = chalk.green.inverse;
 const red = chalk.red;
 const redI = chalk.red.bold.inverse;
-const orange = chalk.keyword('orange');
-const orangeI = chalk.keyword('orange').inverse;
+const orange = chalk.hex('#FFA500');
+const orangeI = chalk.hex('#FFA500').inverse;
 const blue = chalk.blue;
 const blueI = chalk.blue.inverse;
 
@@ -29,7 +29,7 @@ export function alert(options) {
 
     if (type === 'info') {
         console.log(
-            `\n${sym.info} ${blueI.inverse(` ${printName} `)} ${blue(msg)}\n`
+            `\n${sym.info} ${blueI(` ${printName} `)} ${blue(msg)}\n`
         );
     }
 
@@ -41,7 +41,7 @@ export function alert(options) {
 
     if (type === 'error') {
         console.log(
-            `\n${sym.error} ${redI.inverse(` ${printName} `)} ${red(msg)}\n`
+            `\n${sym.error} ${redI(` ${printName} `)} ${red(msg)}\n`
         );
     }
 }
